@@ -446,8 +446,8 @@
       }
     }
   ],
-  "nxCloudId": "6b10a465ae4bf88ef738a049",
-  "nxCloudUrl": "http://localhost:4202",
+  "nxCloudId": "6b10e01ed1dd68ca07d8a2b8",
+  "nxCloudUrl": "https://staging.nx.app",
   "parallel": 1,
   "bust": 3262,
   "defaultBase": "master",
